@@ -1,4 +1,3 @@
-# Loadbalance Coin-Daemon with HAproxy
 Putting a loadbalancer in between your explorer and your coins is an extremely useful means to limit overwhelming your RPC connections and ensuring you always have a connection to the network. In this tutorial we're going to setup [HAproxy](http://www.haproxy.org) on a VM, configure three coinDaemon endpoints, and point our explorer to the HAproxy loadbalancer instead of directly to the daemon. 
 
 ## Environment being used
